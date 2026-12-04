@@ -1,11 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KDTV9MVN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unir y Limpiar Archivos Excel y CSV Online Gratis | Sin Duplicados</title>
     <meta name="description" content="Herramienta gratuita para unir múltiples archivos Excel o CSV en uno solo, eliminar filas duplicadas y limpiar espacios en segundos. 100% privado en tu navegador.">
-    <script src="https://sheetjs.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
     <style>
         :root {
             --primary: #107c41;
@@ -169,6 +175,7 @@
     processBtn.addEventListener('click', async () => {
         processBtn.disabled = true;
         processBtn.textContent = 'Procesando datos...';
+        if (typeof gtag === 'function') { gtag('event', 'descargar_excel_limpio'); }
 
         const removeDuplicates = document.getElementById('optDuplicates').checked;
         const trimSpaces = document.getElementById('optTrim').checked;
